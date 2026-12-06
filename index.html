@@ -1,141 +1,139 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Glamorous Care Initiative — Caring in Love, United as One</title>
-    <meta name="description" content="Glamorous Care Initiative is a welfare organization dedicated to caring for its members and bringing people together in love and unity.">
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link rel="icon" type="image/png" href="assets/logo.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="This website is no longer available.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Website no longer available</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #382d3d;
+      background: #fbf3ef;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      background:
+        radial-gradient(ellipse at 12% 18%, rgb(255 205 163 / 55%), transparent 38%),
+        radial-gradient(ellipse at 88% 82%, rgb(199 184 237 / 48%), transparent 38%),
+        linear-gradient(135deg, #fff8ec 0%, #fbefed 52%, #f1effb 100%);
+    }
+
+    main {
+      width: min(100%, 620px);
+      padding: clamp(32px, 8vw, 68px);
+      border: 1px solid rgb(255 255 255 / 90%);
+      border-radius: 24px;
+      background: rgb(255 255 255 / 88%);
+      box-shadow: 0 24px 80px rgb(88 56 74 / 12%);
+      text-align: center;
+    }
+
+    .mark {
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 30px;
+      display: grid;
+      place-items: center;
+      border-radius: 18px;
+      background: linear-gradient(145deg, #f5b85f 0%, #ee8b7b 58%, #b18bd8 100%);
+      color: #fff;
+      box-shadow: 0 8px 20px rgb(210 129 111 / 23%);
+    }
+
+    .mark svg {
+      width: 27px;
+      height: 27px;
+    }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: #a45f70;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 470px;
+      margin: 0 auto;
+      color: #382d3d;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(2.2rem, 8vw, 3.4rem);
+      font-weight: 400;
+      letter-spacing: -0.045em;
+      line-height: 1.08;
+    }
+
+    .message {
+      max-width: 410px;
+      margin: 22px auto 0;
+      color: #706876;
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+
+    .divider {
+      width: 44px;
+      height: 1px;
+      margin: 32px auto 22px;
+      background: linear-gradient(90deg, #f2bd72, #e99485, #b99adc);
+    }
+
+    .thanks {
+      margin: 0;
+      color: #89818d;
+      font-size: 0.875rem;
+      line-height: 1.6;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      main {
+        animation: arrive 600ms ease-out both;
+      }
+
+      @keyframes arrive {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    }
+  </style>
 </head>
 <body>
-    <header class="navbar">
-        <a href="index.html" class="logo">
-            <img src="assets/logo.png" alt="Glamorous Care Initiative Logo" class="logo-img">
-        </a>
-        <button class="mobile-toggle" aria-label="Toggle navigation" id="mobileToggle">
-            <i class="fa-solid fa-bars"></i>
-        </button>
-        <nav class="nav-links" id="navLinks">
-            <a href="index.html" class="nav-link active">Home</a>
-            <a href="about.html" class="nav-link">About Us</a>
-            <a href="leadership.html" class="nav-link">Leadership Team</a>
-            <a href="activities.html" class="nav-link">Activities</a>
-            <a href="membership.html" class="nav-link">Membership</a>
-            <a href="register.html" class="nav-link">Register</a>
-            <a href="gallery.html" class="nav-link">Gallery</a>
-            <a href="news.html" class="nav-link">News & Events</a>
-            <a href="contact.html" class="nav-link">Contact Us</a>
-            <a href="portal.html" class="nav-link nav-portal"><i class="fa-solid fa-circle-user"></i> My Portal</a>
-        </nav>
-    </header>
-
-    <main id="main-content">
-<section id="home" class="page active">
-            <!-- Hero Carousel -->
-            <div class="hero-carousel" id="heroCarousel">
-                <div class="hero-slide active slide-1">
-                    <div class="hero-content">
-                        <img src="assets/logo.png" alt="GCI Logo" class="hero-logo animate-fade-in-up">
-                        <h1 class="animate-fade-in-up delay-1">Glamorous Care Initiative</h1>
-                        <p class="hero-slogan animate-fade-in-up delay-1">"Caring in Love, United as One"</p>
-                        <p class="animate-fade-in-up delay-2">A welfare organization dedicated to caring for its members and bringing people together in love and unity. We believe true glamour is reflected in kindness, faith, and the light we share with others.</p>
-                        <a href="#register" class="btn btn-primary btn-pulse animate-fade-in-up delay-2">Join Us Today</a>
-                    </div>
-                </div>
-                
-                <div class="hero-slide slide-2">
-                    <div class="hero-content">
-                        <i class="fa-solid fa-hands-holding-circle hero-icon animate-fade-in-up"></i>
-                        <h1 class="animate-fade-in-up delay-1">Compassion in Action</h1>
-                        <p class="hero-slogan animate-fade-in-up delay-1">Supporting Each Other</p>
-                        <p class="animate-fade-in-up delay-2">We are committed to uplifting lives through shared responsibility, welfare support, and community service. Together, we make a lasting difference.</p>
-                        <a href="#about" class="btn btn-secondary animate-fade-in-up delay-2">Learn More</a>
-                    </div>
-                </div>
-
-                <div class="hero-slide slide-3">
-                    <div class="hero-content">
-                        <i class="fa-solid fa-dove hero-icon animate-fade-in-up"></i>
-                        <h1 class="animate-fade-in-up delay-1">Spiritually Grounded</h1>
-                        <p class="hero-slogan animate-fade-in-up delay-1">Guided by Faith & Integrity</p>
-                        <p class="animate-fade-in-up delay-2">Rooted in strong spiritual values, we foster cooperation, mutual respect, and personal growth among all our members.</p>
-                        <a href="#contact" class="btn btn-primary animate-fade-in-up delay-2">Get in Touch</a>
-                    </div>
-                </div>
-
-                <!-- Hero Carousel Controls -->
-                <button class="hero-btn prev" id="heroPrev"><i class="fa-solid fa-chevron-left"></i></button>
-                <button class="hero-btn next" id="heroNext"><i class="fa-solid fa-chevron-right"></i></button>
-                <div class="hero-dots" id="heroDots">
-                    <!-- Dots generated by JS -->
-                </div>
-            </div>
-            <div class="quick-links container">
-                <div class="card">
-                    <i class="fa-solid fa-eye card-icon"></i>
-                    <h3>Our Vision</h3>
-                    <p>To build a united, compassionate, and spiritually grounded community where individuals support one another and uplift lives.</p>
-                    <a href="#about" class="link-text">Read more <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                <div class="card">
-                    <i class="fa-solid fa-bullseye card-icon"></i>
-                    <h3>Our Mission</h3>
-                    <p>To care for our members and society by encouraging togetherness, providing welfare support, and engaging in meaningful community service.</p>
-                    <a href="#about" class="link-text">Read more <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-                <div class="card">
-                    <i class="fa-solid fa-users card-icon"></i>
-                    <h3>Join Our Family</h3>
-                    <p>Become a member and experience the power of compassion, shared responsibility, and community service.</p>
-                    <div id="liveMemberCount" style="margin: 15px 0; font-weight: 700; color: var(--color-blue); font-size: 1.3rem; text-align: center; background: #e0f2fe; padding: 10px; border-radius: 10px; display: none;">
-                        <i class="fa-solid fa-spinner fa-spin"></i> Loading...
-                    </div>
-                    <a href="#membership" class="link-text">Learn how <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-            </div>
-        </section>
-</main>
-
-    <footer id="footer">
-        <div class="container footer-content">
-            <div class="footer-brand">
-                <img src="assets/logo.png" alt="Glamorous Care Initiative Logo" class="footer-logo">
-                <p>"Caring in Love, United as One"</p>
-            </div>
-            <div class="footer-links">
-                <h4>Quick Links</h4>
-                <a href="#about">About Us</a>
-                <a href="#membership">Membership</a>
-                <a href="#register">Register</a>
-                <a href="#portal">Member Portal</a>
-                <a href="#activities">Activities</a>
-                <a href="#contact">Contact Us</a>
-            </div>
-            <div class="footer-socials">
-                <h4>Follow Us</h4>
-                <div class="social-icons">
-                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
-                </div>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Glamorous Care Initiative. All rights reserved.</p>
-            <p class="designer-credit">Designed by <strong>LameckTech</strong> | <i class="fa-solid fa-phone"></i> 0790397468</p>
-        </div>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    <!-- Export Libraries (SheetJS for Excel; docx is lazy-loaded on demand) -->
-    <script src="https://cdn.sheetjs.com/xlsx-latest/package/dist/xlsx.full.min.js"></script>
-
-    <script src="app.js?v=1.2"></script>
-    <!-- Version 4.4.0 - Lazy-load heavy export libs -->
-    <script src="portal.js?v=4.6"></script>
+  <main>
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M7 3.75h7l4.25 4.5v11A1.75 1.75 0 0 1 16.5 21h-9A1.75 1.75 0 0 1 5.75 19.25v-13A2.5 2.5 0 0 1 8.25 3.75Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M14 4v5h4.5M9 13h6M9 16.5h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <p class="eyebrow">A note for visitors</p>
+    <h1>This website is no longer available.</h1>
+    <p class="message">The site has been taken offline at the request of its owners. We’re sorry for any inconvenience.</p>
+    <div class="divider" aria-hidden="true"></div>
+    <p class="thanks">Thank you for your understanding.</p>
+  </main>
 </body>
-</html><!-- Trigger fresh deploy -->
+</html>
